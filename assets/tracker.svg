@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 340" width="600" height="340">
+  <title>Covryn tracks apple 04 across a conveyor</title>
+  <defs>
+    <pattern id="paper" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#477965" opacity=".25"/>
+    </pattern>
+    <pattern id="screen" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(23)">
+      <circle cx="2.5" cy="2.5" r="1.1" fill="#591c16"/>
+    </pattern>
+    <pattern id="light" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(23)">
+      <circle cx="3" cy="3" r="1.2" fill="#ffd583"/>
+    </pattern>
+    <pattern id="teeth" width="14" height="10" patternUnits="userSpaceOnUse" patternTransform="skewX(-30)">
+      <path d="M0 0H3V10H0z" fill="#b9ddc5"/>
+    </pattern>
+    <pattern id="roller" width="80" height="66" patternUnits="userSpaceOnUse" y="258" x="20">
+      <g transform="translate(40 32)" stroke="#153e32">
+        <circle r="30" fill="#96b9a5" stroke-width="2"/>
+        <circle r="26.5" fill="#d5e5cd" stroke-width="1.5"/>
+        <path d="M-22 0a22 22 0 1 1 44 0" fill="none"/>
+        <path d="M22 0C22 27-20 32-22 0q9 15 23 13Q15 12 22 0" fill="#73a089" stroke="none"/>
+        <circle r="11.5" stroke-width="2" fill="#90b5a0"/>
+        <path d="M-7 0l3-6h8l3 6-3 6h-8z" stroke-width="1.5" fill="#e3edd9"/>
+        <path d="M-4-3l8 6" fill="none" stroke-width="2"/>
+      </g>
+    </pattern>
+    <g id="apple" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="1" cy="141" rx="67" ry="5" fill="#39634b" opacity=".35"/>
+      <path fill="#ee4d27" stroke="#533321" stroke-width="2.3" d="M-3 10C-27 0-46 1-61 20Q-81 47-65 89C-56 113-41 139-23 140Q-16 141-6 137Q0 134 11 138C34 146 50 128 62 100C78 61 77 26 55 10C36-4 17 7 4 10Q1 11-3 10Z"/>
+      <path fill="#cf321f" d="M-60 98Q-40 132 3 119C51 102 66 37 46 8C73 20 77 58 62 96Q43 147 13 137Q-1 132-11 138Q-39 148-60 98"/>
+      <path fill="url(#screen)" opacity=".86" d="M-54 110Q-9 133 28 86C47 61 54 36 47 9C78 24 74 68 61 99Q45 141 24 139C14 139 7 132-4 135C-28 144-39 137-54 110"/>
+      <path fill="#ab2a20" d="M-30 137Q-19 139-7 127L-8 134C8 118 22 117 40 94Q29 116 5 131Q4 132 11 136Q2 132-6 136Q-22 141-30 137M30 135Q53 113 62 83Q56 116 35 133M-20 14Q-3 17 17 12C6 20-4 21-20 14"/>
+      <path fill="url(#light)" opacity=".85" d="M-59 20C-50 8-33-1-11 8Q5 17 15 8Q-23 28-32 57Q-43 81-29 105Q-58 87-62 62Q-68 38-59 20"/>
+      <path fill="#ffb763" d="M-41 15Q-23 5-11 16Q-25 16-41 31C-52 42-53 53-60 53Q-60 30-41 15M12 11Q35 1 43 10Q30 8 12 11" />
+      <path fill="#fff4cf" d="M-48 26Q-35 12-26 18Q-24 21-34 27Q-48 35-50 43Q-58 51-57 42Q-55 33-48 26M-54 57q0 7 4 10q4 0 3-9t-7-1"/>
+      <path d="M-62 69Q-54 101-35 116M-25 14Q-10 23 8 15M54 27Q60 38 58 51" fill="none" stroke="#952919" stroke-width="1.5"/>
+      <path d="M-3 17Q-5-4-19-20L-11-24Q4-3 2 16Z" fill="#734629" stroke="#3b3422" stroke-width="2.2"/>
+      <path d="M-15-20Q-5-6-4 3" fill="none" stroke="#ebbd70" stroke-width="1.7"/>
+      <path d="M-3-4Q8-42 55-34Q47-5 24-4Q10-3-3-4Z" fill="#236345" stroke="#153e32" stroke-width="2"/>
+      <path d="M0-5Q11-36 53-33Q21-26 0-5" fill="#70a962"/>
+      <path d="M-3-4Q23-28 49-32M11-16L14-24M22-22L26-30M7-12L24-12M18-19L34-18M29-25L43-25" fill="none" stroke="#153e32" stroke-width="1.6"/>
+    </g>
+    <g id="sight" stroke="#134a3d" fill="none" stroke-width="2">
+      <path d="M-6 0H6M0-6V6"/>
+    </g>
+  </defs>
+  <path fill="#d9e9dc" d="M0 0H600V340H0Z"/>
+  <path fill="url(#paper)" d="M0 0H600V340H0Z"/>
+  <path fill="#193f35" d="M0 245H600V340H0Z"/>
+  <path fill="#acd0b8" d="M0 233H600V245H0Z"/>
+  <path d="M0 233H600M0 245H600M0 259H600M0 321H600M0 336H600" stroke="#123f32" stroke-width="2"/>
+  <path d="M0 247H600V257H0ZM0 323H600V333H0Z" fill="url(#teeth)"/>
+  <path fill="url(#roller)" d="M0 258H600V322H0Z"/>
+  <path d="M0 258H600M0 322H600" stroke="#80aa93" stroke-width="2"/>
+  <g transform="translate(62 98) scale(-1 1) rotate(5 0 138)"><use xlink:href="#apple"/></g>
+  <use xlink:href="#apple" x="300" y="100"/>
+  <g transform="translate(543 97) rotate(9 0 138)"><use xlink:href="#apple"/></g>
+  <path d="M205 215V254H244M356 254H395V215" stroke="#d9e9dc" stroke-width="8" fill="none"/>
+  <g fill="none" stroke="#124d41" stroke-width="4.5">
+    <path d="M205 87V48H244M356 48H395V87M205 215V254H244M356 254H395V215"/>
+  </g>
+  <path fill="#124d41" d="M203 16H294V50H203Z"/>
+  <text x="248" y="40" fill="#f5fff6" text-anchor="middle" font-family="ui-monospace, monospace" font-size="20" font-weight="bold" letter-spacing="1">ID 04</text>
+  <use xlink:href="#sight" x="205" y="151"/>
+  <use xlink:href="#sight" x="395" y="151"/>
+  <g fill="none" stroke="#205348" stroke-width="2" stroke-dasharray="5 5" opacity=".78">
+    <path d="M142 151H191M409 151H460"/>
+  </g>
+</svg>

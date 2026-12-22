@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 340" width="600" height="340">
+  <title>BotMR Toolpack turns a stack of issue reports into a short terminal list</title>
+  <defs>
+    <pattern id="paper" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#a35735" opacity=".28"/>
+    </pattern>
+    <pattern id="screen" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+      <circle cx="2.25" cy="2.25" r="1.2" fill="#782f2f"/>
+    </pattern>
+    <pattern id="plate" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <path d="M0 0v6" stroke="#451c2e" stroke-width="2.75"/>
+    </pattern>
+    <g id="sheet" stroke="#612634" stroke-linejoin="round">
+      <path d="M-65-183H42L66-159V0H-65Z" fill="#ffedd1" stroke-width="3"/>
+      <path d="M-65-183H42L66-159V0H-65Z" fill="url(#screen)" opacity=".28"/>
+      <path d="M42-183V-159H66M-55-165H-1M-55-145H23M-55-132H7M-55-119H28M-55-106H37M-55-93H7M-55-71H39M-55-58H24M-55-45H35M-55-32H-2" fill="none" stroke-width="3.5"/>
+    </g>
+    <g id="status" fill="none" stroke="#ffab60" stroke-width="3">
+      <circle r="6"/>
+      <circle r="1.25" fill="#ffab60" stroke="none"/>
+    </g>
+  </defs>
+  <path fill="#ffdfc2" d="M0 0H600V340H0Z"/>
+  <path fill="url(#paper)" d="M0 0H600V340H0Z"/>
+  <g transform="translate(136 265)" stroke-linejoin="round">
+    <path d="M-106-136L-57 15L-17 6L64 24L104-147Z" fill="url(#screen)"/>
+    <use xlink:href="#sheet" transform="rotate(-19)"/>
+    <use xlink:href="#sheet" transform="rotate(-8)"/>
+    <use xlink:href="#sheet" transform="rotate(3)"/>
+    <g transform="rotate(14)">
+      <path d="M-65-183H42L66-159V0H-65Z" fill="#fff4d9" stroke="#562236" stroke-width="3"/>
+      <path fill="url(#screen)" d="M42-182L65-159L65-143L39-159Z"/>
+      <path d="M42-183V-159H66Z" fill="#fa8242" stroke="#562236" stroke-width="2.5"/>
+      <g stroke="#622839" fill="none">
+        <circle cx="-40" cy="-155" r="10.5" fill="#ff7d3e" stroke-width="2.4"/>
+        <path d="M-40-160v6m0 2v2" stroke-width="3"/>
+        <path d="M-20-158H21M-20-150H8" stroke-width="4"/>
+        <path d="M-51-128H48M-51-117H31M-51-106H48M-51-95H17M-51-38H47M-51-27H32M-51-16H8" stroke-width="3.8"/>
+        <path d="M-51-79H51V-52H-51Z" fill="#ffb074" stroke-width="2"/>
+        <path d="M-43-70h86M-43-62h63" stroke-width="3"/>
+      </g>
+    </g>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M249 171Q288 165 305 169L303 151Q322 160 340 180L300 204L303 185Q281 181 249 185Z" fill="url(#screen)"/>
+    <path d="M247 163Q279 157 303 161L300 143Q321 155 337 173Q317 186 297 197L301 178Q276 174 247 178Z" fill="#f5692b" stroke="#612634" stroke-width="3"/>
+    <path d="M254 168Q273 164 294 166M307 153L322 164" fill="none" stroke="#ffe3b6" stroke-width="2.4"/>
+    <path d="M269 136L275 146M286 125L287 140M267 205L273 195" fill="none" stroke="#6e2b35" stroke-width="3"/>
+  </g>
+  <g transform="translate(354 78)" stroke-linejoin="round">
+    <rect x="13" y="15" width="211" height="184" rx="9" fill="url(#screen)"/>
+    <rect x="7" y="8" width="211" height="184" rx="9" fill="#d5673d" stroke="#481c30" stroke-width="3"/>
+    <rect x="7" y="8" width="211" height="184" rx="9" fill="url(#plate)"/>
+    <rect width="211" height="184" rx="8" fill="#4d2138" stroke="#40162a" stroke-width="3"/>
+    <path d="M0 33V8Q0 0 8 0H203Q211 0 211 8V33Z" fill="#fa8146" stroke="#40162a" stroke-width="3"/>
+    <path d="M5 9Q5 5 10 5H200" stroke="#ffbf7a" stroke-width="2" fill="none"/>
+    <g stroke="#4d2138" stroke-width="2" fill="#fff0ca">
+      <circle cx="18" cy="17" r="5.5"/>
+      <circle cx="37" cy="17" r="5.5"/>
+      <circle cx="56" cy="17" r="5.5"/>
+    </g>
+    <path d="M163 14h33M163 20h33" stroke="#5c2830" stroke-width="2"/>
+    <path d="M20 51L32 60L20 69M41 68H57" fill="none" stroke="#ffbd73" stroke-width="4.5"/>
+    <use xlink:href="#status" x="25" y="94"/>
+    <use xlink:href="#status" x="25" y="124"/>
+    <use xlink:href="#status" x="25" y="154"/>
+    <g font-family="ui-monospace,monospace" font-size="19" font-weight="bold" fill="#fff0ce">
+      <text x="43" y="101">#14</text>
+      <text x="43" y="131">#28</text>
+      <text x="43" y="161">#56</text>
+    </g>
+    <path d="M93 94H188M93 124H162M93 154H178" stroke-width="5" stroke="#ffe5b7" />
+  </g>
+</svg>

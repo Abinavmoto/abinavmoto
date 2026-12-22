@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Abinav Ramesh — Industrial IoT, machine vision and field notes</title>
+  <meta name="description" content="I'm Abinav, a solution architect at Zoho IoT. Explore my work on factory floors, try my open-source projects, and read what I've learned from talking to machines.">
+  <meta name="theme-color" content="#faf9f4">
+  <link rel="canonical" href="https://abinavmoto.github.io/abinavmoto/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/DMSans_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/Fraunces_400Regular_Italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>.switch{display:none}</style></noscript>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abinav Ramesh — I talk to machines for a living.">
+  <meta property="og:url" content="https://abinavmoto.github.io/abinavmoto/">
+  <meta property="og:description" content="From embedded software to the factory floor. Projects, field notes and experiments in industrial AI.">
+  <meta property="og:image" content="https://abinavmoto.github.io/abinavmoto/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Abinav Ramesh. I talk to machines for a living. A robot arm draws a signal in blue ink.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@abinavmoto">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Abinav Ramesh","alternateName":"Abinavmoto","url":"https://abinavmoto.github.io/abinavmoto/","jobTitle":"Solution Architect","worksFor":{"@type":"Organization","name":"Zoho Corporation"},"sameAs":["https://github.com/Abinavmoto","https://www.linkedin.com/in/abinavramesh/","https://x.com/abinavmoto","https://medium.com/@abinavmoto"]}
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+  <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .3a12 12 0 0 0-3.794 23.386c.6.113.82-.258.82-.577 0-.285-.01-1.04-.016-2.04-3.338.725-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.091-.746.082-.731.082-.731 1.205.084 1.838 1.237 1.838 1.237 1.07 1.834 2.807 1.304 3.492.997.109-.775.419-1.304.762-1.604-2.665-.303-5.467-1.332-5.467-5.931 0-1.31.468-2.381 1.236-3.221-.124-.303-.535-1.524.118-3.176 0 0 1.008-.323 3.3 1.23A11.504 11.504 0 0 1 12 6.1c1.02.005 2.047.138 3.007.405 2.29-1.553 3.297-1.23 3.297-1.23.656 1.652.244 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.922.431.37.814 1.102.814 2.222 0 1.604-.014 2.898-.014 3.293 0 .322.216.695.825.578A12 12 0 0 0 12 .3Z"/></symbol>
+  <symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V8.997h3.414v1.566h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.284ZM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128Zm1.782 13.019H3.555V8.997h3.564ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0Z"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8L7 20Z" fill="currentColor" stroke="none"/></symbol>
+</svg>
+<header class="wrap masthead">
+  <a class="brand" href="#top">
+    <span class="face"><img src="https://avatars.githubusercontent.com/u/36220349?v=4" width="94" height="94" alt="" referrerpolicy="no-referrer"></span>
+    Abinav Ramesh
+  </a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#journey">Journey</a><a href="#writing">Writing</a>
+    <a class="contact-link" href="#contact">Say hello <svg class="icon"><use href="#ne"/></svg></a>
+  </nav>
+</header>
+
+<main class="wrap" id="main">
+  <section class="hero" aria-labelledby="intro">
+    <div class="intro">
+      <p class="hand greeting">Vanakkam, I’m Moto!<svg viewBox="0 0 34 34" aria-hidden="true"><path d="m4 14 2-11m5 16L23 5m-8 21 15-4"/></svg></p>
+      <h1 id="intro">I talk to <em>machines</em><br>for a living<span>.</span></h1>
+      <p class="summary">I’m a solution architect at <strong>Zoho IoT</strong>. I work with factory teams to figure out why a line stopped, where the time went, and which signals to trust.</p>
+      <div class="actions">
+        <a href="#work" class="primary">See my work <svg class="icon"><use href="#down"/></svg></a>
+        <div class="socials">
+          <a href="https://github.com/Abinavmoto" aria-label="GitHub" title="GitHub"><svg class="icon"><use href="#gh"/></svg></a>
+          <a href="https://www.linkedin.com/in/abinavramesh/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon"><use href="#in"/></svg></a>
+          <a href="https://x.com/abinavmoto" aria-label="X" title="X"><svg class="icon"><use href="#x"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="sketch">
+      <img width="1254" height="1254" src="assets/robot.webp" alt="A factory robot holding a pencil and drawing a signal in blue ink." fetchpriority="high">
+      <svg class="trace" viewBox="0 0 480 102" aria-hidden="true">
+        <path class="ink" pathLength="1" d="M3 71q32-5 53-2l22-1 8-12 9 29 10-54 12 44 9-7 34 1 8-5 12 5 20-1 9-14 8 37 11-84 12 73 9-15 6 2 37 1q24-18 34-2t35 1q23-10 36-2t35 0q22-7 45 4"/>
+      </svg>
+      <div class="annotation hand" aria-hidden="true">They talk back.
+        <svg viewBox="0 0 60 70"><path d="M48 3Q51 49 7 59m9-16L6 60l19 2"/></svg>
+      </div>
+    </div>
+  </section>
+  <section id="work" class="area">
+    <div class="heading">
+      <h2>Selected work</h2>
+      <a class="arrow-link" href="https://github.com/Abinavmoto?tab=repositories">All projects <svg class="icon"><use href="#ne"/></svg></a>
+    </div>
+    <div class="projects">
+      <article>
+        <a class="project" href="https://abinavmoto.github.io/Blackbox-cnc/">
+          <div class="visual"><img src="assets/blackbox.svg" width="600" height="340" alt="Spindle load rises as coolant pressure falls before a simulated CNC trip."></div>
+          <h3>Blackbox CNC <svg class="icon"><use href="#ne"/></svg></h3>
+          <p>A flight recorder for CNC machines. Rewind a simulated spindle trip and see what changed 18 seconds earlier.</p>
+        </a>
+        <div class="links"><a href="https://abinavmoto.github.io/Blackbox-cnc/"><svg class="icon"><use href="#play"/></svg>Replay the trip</a><a href="https://github.com/Abinavmoto/Blackbox-cnc">Source <svg class="icon"><use href="#ne"/></svg></a></div>
+      </article>
+      <article>
+        <a class="project" href="https://abinavmoto.github.io/Covryn/">
+          <div class="visual"><img src="assets/tracker.svg" width="600" height="340" alt="The fourth apple on a conveyor has a tracking box around it."></div>
+          <h3>Covryn <svg class="icon"><use href="#ne"/></svg></h3>
+          <p>A detector misses two frames. Do you still count the apple? I built a tracker that lets you replay the evidence behind a count.</p>
+        </a>
+        <div class="links"><a href="https://abinavmoto.github.io/Covryn/#demo"><svg class="icon"><use href="#play"/></svg>Try the tracker</a><a href="https://github.com/Abinavmoto/Covryn">Source <svg class="icon"><use href="#ne"/></svg></a></div>
+      </article>
+      <article>
+        <a class="project" href="https://abinavmoto.github.io/BotMR-Toolpack/">
+          <div class="visual"><img src="assets/toolpack.svg" width="600" height="340" alt="A stack of issue reports becomes a short list in a terminal."></div>
+          <h3>BotMR Toolpack <svg class="icon"><use href="#ne"/></svg></h3>
+          <p>Why feed a coding agent 50 full issues to find one bug? This local tool gives it a shortlist, then lets it open just what it needs.</p>
+        </a>
+        <div class="links"><a href="https://abinavmoto.github.io/BotMR-Toolpack/#demo"><svg class="icon"><use href="#play"/></svg>Try Toolpack</a><a href="https://github.com/Abinavmoto/BotMR-Toolpack">Source <svg class="icon"><use href="#ne"/></svg></a></div>
+      </article>
+    </div>
+  </section>
+  <section id="journey" class="area two-col">
+    <div class="lead">
+      <h2>My journey</h2>
+      <p>I’m from Madurai. My family works in steel, so a lost hour on a machine means something very specific to me. It’s an order that might miss the truck.</p>
+      <p>I started out writing code for tiny boards. These days I spend a lot more time asking people on the shop floor what the code got wrong.</p>
+      <a class="arrow-link" href="https://www.linkedin.com/in/abinavramesh/">More on LinkedIn <svg class="icon"><use href="#ne"/></svg></a>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span class="date">Nov 2023 — Present</span>
+        <h3>Solution architect · Zoho IoT</h3>
+        <p>I lead industrial IoT deployments, from the first plant visit through rollout. In more than 50 factory visits, I’ve helped teams define what counts as a stoppage, trace energy use and spot when a process drifts outside its limits.</p>
+        <p>I’ve also worked with IRIM as a digital maturity assessor for the National Awards for Manufacturing Competitiveness.</p>
+      </li>
+      <li>
+        <span class="date">Apr 2022 — Oct 2023</span>
+        <h3>Edge computing · Zoho</h3>
+        <p>I built software that reads data from PLCs and CNC controllers. Moving over 80 devices to Zoho IoT meant making sense of different protocols, old machines and unreliable connections.</p>
+      </li>
+      <li>
+        <span class="date">Oct 2020 — Jan 2022</span>
+        <h3>Consulting projects · GOAB Solutions</h3>
+        <p>Foundries, textile mills and food plants gave me a close look at how factories actually run. I worked on welding monitoring, process automation and pharmaceutical test equipment.</p>
+      </li>
+      <li>
+        <span class="date">Jun 2019 — Mar 2022</span>
+        <h3>Embedded software · Bosch</h3>
+        <p>I worked on automotive software, including Bluetooth Low Energy and ultra-wideband features for supervised remote parking. Every requirement had to lead back to a test.</p>
+      </li>
+      <li>
+        <span class="date">May 2018 — May 2019</span>
+        <h3>Project engineering · NuraTechLabs</h3>
+        <p>My first role took me from C and Linux prototypes to a remote monitoring system used at more than 250 telecom tower sites across India.</p>
+      </li>
+      <li>
+        <span class="date">2014 — 2018</span>
+        <h3>Panimalar Engineering College</h3>
+        <p>My college project used LoRa to connect sensors across a model smart city. Some of my first <a class="in-text" href="https://github.com/Abinavmoto/AVR-Codes">AVR programs</a> are still on GitHub.</p>
+      </li>
+    </ol>
+  </section>
+  <section class="area two-col" id="writing">
+    <div class="lead">
+      <h2>Field notes</h2>
+      <p>I write about the questions that come up on site. Here’s one you can try.</p>
+      <div class="shift">
+        <h3>How long did the machine run?</h3>
+        <p>One eight-hour shift. Two ways to count it.</p>
+        <div class="switch" role="group" aria-label="What counts as running?">
+          <button aria-pressed="true" data-mode="on">Power on</button><button aria-pressed="false" data-mode="parts">Making parts</button>
+        </div>
+        <div class="hours" aria-hidden="true"><i></i><i></i><i class="wait"></i><i></i><i class="wait"></i><i></i><i></i><i class="wait"></i></div>
+        <output aria-live="polite">8 hours with power on</output>
+        <noscript>Only 5 of those hours produced parts.</noscript>
+      </div>
+    </div>
+    <div class="reading">
+      <a href="https://www.linkedin.com/posts/abinavramesh_iiot-manufacturing-industry40-activity-7503501076692803584-rkow">
+        <span class="date">LinkedIn · Production</span>
+        <h3>Eight hours on. Five hours making parts.</h3>
+        <p>How a perfectly accurate dashboard can give the wrong answer.</p><svg class="icon"><use href="#ne"/></svg>
+      </a>
+      <a href="https://medium.com/@abinavmoto/plc-connectivity-guide-opc-ua-modbus-mqtt-6811f900a373">
+        <span class="date">Medium · 6 min read</span>
+        <h3>The most expensive sentence in industrial IoT</h3>
+        <p>“We only need a few tags from the PLC.” What I check before I estimate the job.</p><svg class="icon"><use href="#ne"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/posts/abinavramesh_pokayoke-manufacturing-quality-activity-7507432954361442304-yhJt">
+        <span class="date">LinkedIn · Quality</span>
+        <h3>What happens after “operator error”?</h3>
+        <p>If the same mistake can happen tomorrow, what did we fix today?</p><svg class="icon"><use href="#ne"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/posts/abinavramesh_predictivemaintenance-manufacturingdigitalization-activity-7478257983995400192-DyeI">
+        <span class="date">LinkedIn · Industrial AI</span>
+        <h3>Before you try to predict a breakdown</h3>
+        <p>Four things I look for in a plant’s maintenance records and machine signals.</p><svg class="icon"><use href="#ne"/></svg>
+      </a>
+    </div>
+  </section>
+  <section class="area two-col now" id="now">
+    <div class="lead"><h2>On my bench</h2><span class="date">December 2026</span></div>
+    <div>
+      <h3>Can you replay a lab experiment like a machine trip?</h3>
+      <p>I’m exploring scientific automation. I want to line up instrument readings, alarms and the steps a scientist took, then see exactly where two runs started to differ.</p>
+      <h3>What should an AI running inside a factory know?</h3>
+      <p>Imagine a log with three alarm resets. Did the machine break down three times? Maybe someone pressed reset three times. I want to know when a local model will ask for the machine history before it answers.</p>
+    </div>
+  </section>
+</main>
+<footer class="wrap area" id="contact">
+  <div><p class="hand">Your turn.</p><h2>Let’s talk<em>.</em></h2></div>
+  <div class="reach">
+    <p>Working on a stubborn machine problem? Tell me what the machine says and what the operator says. I’d love to hear both.</p>
+    <div class="channels">
+      <a href="https://x.com/abinavmoto" class="arrow-link">X / Twitter <svg class="icon"><use href="#ne"/></svg></a>
+      <a href="https://www.linkedin.com/in/abinavramesh/" class="arrow-link">LinkedIn <svg class="icon"><use href="#ne"/></svg></a>
+      <a href="https://github.com/Abinavmoto" class="arrow-link">GitHub <svg class="icon"><use href="#ne"/></svg></a>
+    </div>
+  </div>
+  <div class="signature"><span>Abinav Ramesh · Tamil Nadu, India</span><a href="#top">Back to top <svg class="icon"><use href="#down"/></svg></a></div>
+</footer>
+</body>
+</html>
